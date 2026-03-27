@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover" />
+  <title>Bitácora Unidades</title>
+
+  <!-- Import map (ready to add esm.sh libs if needed) -->
+  <script type="importmap">
+  {
+    "imports": {
+      "jspdf": "https://esm.sh/jspdf@2.5.1",
+      "html2canvas": "https://esm.sh/html2canvas@1.4.1"
+    }
+  }
+  </script>
+
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <div id="app">
+    <div class="topbar">
+      
+      <div class="left-actions">
+        <button id="newReportBtn" class="btn primary">Nuevo reporte</button>
+      </div>
+      <div class="actions">
+        <button id="exportPdfTopBtn" class="btn">Exportar PDF</button>
+        <button id="clearAllBtn" class="btn">Borrar todos los registros</button>
+        <button id="logoutBtn" class="btn">Cerrar sesión</button>
+      </div>
+    </div>
+
+    <div id="listContainer" class="list"></div>
+
+    <!-- Modals -->
+    <div id="modalOverlay" class="overlay hidden" role="dialog" aria-modal="true">
+      <div class="modal">
+        <button id="closeModal" class="close">&times;</button>
+        <div id="modalContent"></div>
+      </div>
+    </div>
+  </div>
+
+  <script type="module" src="app.js"></script>
+</body>
+</html>
